@@ -4,26 +4,14 @@
 
 ---
 
-## 📖 Overview
-Sentiment classifier model designed to analyze and sort product/user reviews.
+## 📋 Project Specifications
 
----
-
-## 📊 Project Specifications
-
-### 1. Dataset Details
-* **Source**: IMDb reviews dataset
-* **Size**: 5,000 review records
-
-### 2. Method & Approach
-* **Approach**: TF-IDF vectorization followed by Multinomial Naive Bayes classifier
-* **Metric/Result**: Achieved 86% classification accuracy on the test set
-
-### 3. Tech Stack & Tools
-* **Technologies**: Python, scikit-learn, NLTK
-
-### ✨ Differentiating Features
-- **Generates validation logs to track model parameters and feature vocabulary sizes**
+* **Overview**: "Sentiment classifier model designed to analyze and sort product/user reviews."
+* **Dataset**: "IMDb reviews dataset, 5,000 review records"
+* **Method**: "TF-IDF vectorization followed by Multinomial Naive Bayes classifier"
+* **Results**: "Achieved 86% classification accuracy on the test set"
+* **Tech stack**: "Python, scikit-learn, NLTK"
+* **Unique feature**: "Generates validation logs to track model parameters and feature vocabulary sizes"
 
 ---
 
